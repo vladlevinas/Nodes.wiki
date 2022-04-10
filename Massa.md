@@ -1,15 +1,15 @@
-To run a client: massa_client
-To view the node status: sudo systemctl status massad
-To view the node log: massa_log
-To restart the node: sudo systemctl restart massad
-sudo systemctl stop massad
+* To run a client: massa_client
+* To view the node status: sudo systemctl status massad
+* To view the node log: massa_log
+* To restart the node: sudo systemctl restart massad
+* sudo systemctl stop massad
 
-CLI client commands (use massa_cli_client -h to view the help page):
-massa_buy_rolls
-massa_cli_client
-massa_client
-massa_node_info
-massa_wallet_info
+* CLI client commands (use massa_cli_client -h to view the help page):
+* massa_buy_rolls
+* massa_cli_client
+* massa_client
+* massa_node_info
+* massa_wallet_info
 
 У кого ошибка с бутстрапом нашёл в дискорд следующее , мне помогло
 Останавливаем ноду командой:
